@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+
+
+:root {
+	/* =========================
+	   MEDICAL BRAND COLORS
+	========================= */
+	--chat--color--primary: #1e88e5; /* Medical Blue */
+	--chat--color--primary-shade-50: #1976d2;
+	--chat--color--primary--shade-100: #1565c0;
+
+	--chat--color--secondary: #4caf50; /* Soft Green (confirmation, success) */
+	--chat--color-secondary-shade-50: #43a047;
+
+	--chat--color-white: #ffffff;
+	--chat--color-light: #f5f8fc;
+	--chat--color-light-shade-50: #e3ebf5;
+	--chat--color-light-shade-100: #cfd8e3;
+
+	--chat--color-medium: #b0bec5;
+	--chat--color-dark: var(--chat--button--background--primary); /* Medical Dark Navy */
+	--chat--color-disabled: #cfd8dc;
+	--chat--color-typing: #64748b;
+
+	/* =========================
+	   TYPOGRAPHY & SPACING
+	========================= */
+	--chat--spacing: 1rem;
+	--chat--border-radius: 0.75rem;
+	--chat--transition-duration: 0.25s;
+
+	--chat--font-family:
+		'Inter',
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		Roboto,
+		sans-serif;
+
+	/* =========================
+	   CHAT WINDOW
+	========================= */
+	--chat--window--width: 400px;
+	--chat--window--height: 620px;
+	--chat--window--bottom: 1rem;
+	--chat--window--right: 1rem;
+	--chat--window--z-index: 9999;
+	--chat--window--border: 1px solid var(--chat--color-light-shade-50);
+	--chat--window--border-radius: 6rem;
+	--chat--window--margin-bottom: 1rem;
+
+	/* =========================
+	   HEADER (DOCTOR STYLE)
+	========================= */
+	--chat--header-height: auto;
+	--chat--header--padding: 1rem;
+	--chat--header--background: linear-gradient(
+		135deg,
+		#1e88e5,
+		#1565c0
+	);
+	--chat--header--color: #f31010;
+
+	--chat--heading--font-size: 1.2rem;
+	--chat--subtitle--font-size: 0.85rem;
+	--chat--subtitle--line-height: 1.6;
+
+	/* =========================
+	   MESSAGES
+	========================= */
+	--chat--message--font-size: 0.95rem;
+	--chat--message--padding: 0.75rem 1rem;
+	--chat--message--border-radius: 0.9rem;
+	--chat--message-line-height: 1.55;
+	--chat--message--margin-bottom: 0.6rem;
+
+	/* BOT MESSAGE */
+	--chat--message--bot--background: #ffffff;
+	--chat--message--bot--color: #0f172a;
+	--chat--message--bot--border: 1px solid var(--chat--color-light-shade-50);
+
+	/* USER MESSAGE */
+	--chat--message--user--background: linear-gradient(
+		135deg,
+		#1e88e5,
+		#1976d2
+	);
+	--chat--message--user--color: #ffffff;
+	--chat--message--user--border: none;
+
+	--chat--message--pre--background: rgba(30, 136, 229, 0.08);
+	--chat--messages-list--padding: 1rem;
+
+	/* =========================
+	   TOGGLE BUTTON
+	========================= */
+	--chat--toggle--size: 60px;
+	--chat--toggle--border-radius: 50%;
+	--chat--toggle--background: linear-gradient(
+		135deg,
+		#1e88e5,
+		#1565c0
+	);
+	--chat--toggle--hover--background: #1976d2;
+	--chat--toggle--active--background: #0d47a1;
+	--chat--toggle--color: #ffffff;
+
+	/* =========================
+	   INPUT AREA
+	========================= */
+	--chat--textarea--height: 52px;
+	--chat--textarea--max-height: 18rem;
+
+	--chat--input--font-size: 0.95rem;
+	--chat--input--padding: 0.8rem 1rem;
+	--chat--input--background: #ffffff;
+	--chat--input--text-color: #0f172a;
+	--chat--input--line-height: 1.4;
+	--chat--input--border: 1px solid var(--chat--color-light-shade-50);
+	--chat--input--border-radius: 0.75rem;
+
+	--chat--input--placeholder--font-size: 0.85rem;
+	--chat--input--border-active: 1px solid #1e88e5;
+
+	/* =========================
+	   BUTTONS
+	========================= */
+	--chat--button--padding: 0.55rem 1rem;
+	--chat--button--border-radius: 0.6rem;
+	--chat--button--font-size: 0.9rem;
+
+	--chat--button--color--primary: #ffffff;
+	--chat--button--background--primary: #1e88e5;
+	--chat--button--background--primary--hover: #1565c0;
+
+	--chat--button--color--secondary: #ffffff;
+	--chat--button--background--secondary: #4caf50;
+	--chat--button--background--secondary--hover: #43a047;
+
+	--chat--close--button--color-hover: #e53935;
+
+	/* =========================
+	   SEND & FILE BUTTON
+	========================= */
+	--chat--input--send--button--background: transparent;
+	--chat--input--send--button--color: #1e88e5;
+	--chat--input--send--button--background-hover: rgba(30, 136, 229, 0.1);
+	--chat--input--send--button--color-hover: #1565c0;
+
+	--chat--input--file--button--background: transparent;
+	--chat--input--file--button--color: #64748b;
+
+	--chat--files-spacing: 0.35rem;
+
+	/* =========================
+	   BODY & FOOTER
+	========================= */
+	--chat--body--background: #f5f8fc;
+	--chat--footer--background: #f5f8fc;
+	--chat--footer--color: #64748b;
+}
+
