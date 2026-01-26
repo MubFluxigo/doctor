@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 
-
+ 
 :root {
 	/* =========================
 	   MEDICAL BRAND COLORS
 	========================= */
-	--chat--color--primary: #1e88e5; /* Medical Blue */
-	--chat--color--primary-shade-50: #1976d2;
-	--chat--color--primary--shade-100: #1565c0;
+	--chat--color--primary: #e71095; /* Medical Blue */
+	--chat--color--primary-shade-50: #11df60;
+	--chat--color--primary--shade-100: hsl(0, 84%, 52%);
 
-	--chat--color--secondary: #4caf50; /* Soft Green (confirmation, success) */
-	--chat--color-secondary-shade-50: #43a047;
+	--chat--color--secondary: #200be4; /* Soft Green (confirmation, success) */
+	--chat--color-secondary-shade-50: hsl(335, 85%, 48%);
 
 	--chat--color-white: #ffffff;
 	--chat--color-light: #f5f8fc;

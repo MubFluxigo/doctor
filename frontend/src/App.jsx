@@ -6,18 +6,18 @@ import Footer from "./components/Footer";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import '@n8n/chat/style.css';
-import { createChat } from '@n8n/chat';
+// import { createChat } from '@n8n/chat';
 import { useEffect } from "react";
 function App() {
 
 
-useEffect(()=>{
+// useEffect(()=>{
 
-createChat({
-			webhookUrl: 'https://fluxigoc.app.n8n.cloud/webhook/039cf66c-8c9f-4134-bd5f-d1da2fdee73e/chat'
-		});
+// createChat({
+// 			webhookUrl: 'https://fluxigoc.app.n8n.cloud/webhook/039cf66c-8c9f-4134-bd5f-d1da2fdee73e/chat'
+// 		});
 
-},[])
+// },[])
 
 
   return (
